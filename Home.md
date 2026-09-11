@@ -1,7 +1,7 @@
 # .LOG-hog Wiki
 
 Welcome to the **.LOG-hog** wiki.  
-.LOG-hog is a lightweight, cross-platform Java app for fast note-taking with **encryption-first local storage**.
+.LOG-hog is a very lightweight, cross-platform, pure Java app (no dependencies) for fast note-taking with **encryption-first local storage**.
 
 ## What is .LOG-hog?
 
@@ -17,8 +17,9 @@ Welcome to the **.LOG-hog** wiki.
 
 - Keep writing friction low (quick capture, no workflow overhead)
 - Protect sensitive local notes by default
-- Stay portable and dependency-light
+- Stay portable, pure Java and dependency free (no extra libs for safety and to be light weight)
 - Work consistently on Windows, macOS, and Linux
+
 
 ## Quick Start
 
